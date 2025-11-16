@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APOLLO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: "#2a0002",
+                        maroonSoft: "#3a0005",
+                        maroonLight: "#5a0010",
+                        cream: "#f2e9e4",
+                        softWhite: "#faf7f5"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-softWhite text-maroon">
+
+    
+    <header class="w-full bg-maroonSoft border-b border-maroonLight">
+        <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+            
+            <div class="flex items-center gap-2">
+                <img src="Fotoku/ilustation.svg" class="h-8" alt="logo">
+                <img src="Fotoku/logo-footer.svg">
+            </div>
+
+            <nav class="hidden md:flex space-x-8 text-cream">
+                <a href="#" class="hover:text-maroonLight transition">Home</a>
+                <a href="#" class="hover:text-maroonLight transition">Features</a>
+                <a href="#" class="hover:text-maroonLight transition">How it works</a>
+            </nav>
+
+            <button class="hidden md:block bg-maroonLight px-4 py-2 rounded text-cream">
+                Sign In
+            </button>
+
+            <button id="menuBtn" class="md:hidden text-cream text-2xl">
+                ☰
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden flex-col md:hidden bg-maroonSoft py-4 px-6 space-y-4">
+            <a href="#" class="block hover:text-maroonLight">Home</a>
+            <a href="#" class="block hover:text-maroonLight">Features</a>
+            <a href="#" class="block hover:text-maroonLight">How it works</a>
+            <button class="bg-maroonLight px-4 py-2 rounded w-fit">Sign In</button>
+        </div>
+    </header>
+
+    
+    <section class="w-full bg-softWhite py-20">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center px-6">
+
+            <div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight text-maroon">
+                    LEARN, BUILD, & SHOWCASE  
+                    <span class="text-maroonLight">ALL IN ONE PLATFORM</span>
+                </h1>
+
+                <p class="text-maroon/70 mt-6 max-w-md">
+                    APOLLO is the Advanced Programming and Online Learning Laboratory 
+                    that combines LMS, Project Management, and Portfolio in one seamless 
+                    ecosystem. Learn new skills, collaborate on real projects, and showcase your 
+                    achievement-all within one itegrated platform.
+                </p>
+
+                <div class="flex gap-4 mt-8">
+                    <button class="bg-maroonLight text-cream px-5 py-2 rounded">Get Started for Free</button>
+                    <button class="border border-maroonLight px-5 py-2 rounded text-maroonLight">Explore Features</button>
+                </div>
+            </div>
+
+            <img src="Fotoku/ilustation.svg" class="w-full" alt="hero">
+        </div>
+    </section>
+
+   
+    <section class="w-full bg-softWhite py-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-maroon">What You’ll Get With Apollo</h2>
+            <p class="text-maroon/70 mt-3">
+                A powerful ecosystem designed to help you learn faster, build smarter, and showcase better.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-10 mt-14 px-6">
+
+                <div class="bg-maroonSoft border border-maroonLight p-6 rounded-xl text-cream">
+                    <img src="Fotoku/LMS icon.svg" class="h-14 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Learning Management System</h3>
+                    <p class="text-sm text-cream/70">
+                        Master programming skills with structured modules,interactive lessoond, quizzes,
+                        and coding challenges. Learn by doing, track your progress, and stay on the path
+                        to becomeing job-ready.
+                    </p>
+                </div>
+
+                <div class="bg-maroonSoft border border-maroonLight p-6 rounded-xl text-cream">
+                    <img src="Fotoku/PM icon.svg" class="h-14 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Project Management</h3>
+                    <p class="text-sm text-cream/70">
+                        Turn your knowledge into real experience. Collaborate with teammates, manage tasks,
+                        and track progress-just like working on real-word projects.
+                    </p>
+                </div>
+
+                <div class="bg-maroonSoft border border-maroonLight p-6 rounded-xl text-cream">
+                    <img src="Fotoku/Port icon.svg" class="h-14 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Portfolio Management</h3>
+                    <p class="text-sm text-cream/70">
+                        Showcase your best work in one plce. Every project you build in Apollo can be intanly
+                        added to your portofolio to share with recruiters, peers and teh world.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="w-full bg-softWhite py-20">
+        <div class="max-w-5xl mx-auto text-center bg-maroon p-10 rounded-xl border border-maroonLight">
+
+            <img src="Fotoku/RoketCTA.svg" class="h-12 mx-auto mb-4">
+
+            <h3 class="text-3xl font-bold text-cream mb-4">
+                Ready to Launch Your Journey?
+            </h3>
+
+            <p class="text-cream/70 mb-6">
+                Join Apollo today and experience the all-in-one ecosystem to 
+                learn programming, build real projects, and showcase your portfolio.
+            </p>
+
+            <button class="bg-maroonLight px-6 py-3 rounded text-cream">Get Started Free</button>
+        </div>
+    </section>
+
+    
+    <footer class="w-full bg-maroonSoft py-16">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 px-6 text-cream">
+
+            <div>
+                <h4 class="font-bold text-xl mb-3">
+                    <img src="Fotoku/logo-footer.svg" alt="100">
+                </h4>
+                <p class="text-cream/70 text-sm">
+                    Advanced Programming and Online Learning Laboratory
+                </p>
+
+                <div class="mt-4 text-sm space-y-2">
+                    <p>📞 +62 123 5678 910</p>
+                    <p>📧 apollo@gmail.com</p>
+                    <p>📍 Kampus 4 Universitas Ahmad Dahlan</p>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-3">Quick Links</h4>
+                <ul class="text-cream/70 text-sm space-y-2">
+                    <li>Home</li>
+                    <li>Features</li>
+                    <li>How it works</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-3">Resources</h4>
+                <ul class="text-cream/70 text-sm space-y-2">
+                    <li>Support</li>
+                    <li>Privacy policy</li>
+                    <li>Terms of use</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="border-t border-maroonLight mt-10 pt-6 text-center text-sm text-cream/60">
+            © 2025 Apollo — All Rights Reserved
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById("menuBtn");
+        const menu = document.getElementById("mobileMenu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+</html>
